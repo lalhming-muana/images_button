@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:images_button/dice_roller.dart';
 import 'package:images_button/styled_text.dart';
+
+
 
 class GradientContainer extends StatelessWidget{
 
@@ -21,7 +24,7 @@ class GradientContainer extends StatelessWidget{
             end: Alignment.bottomRight,),
         ),
         child: Center(
-          child: StyledText('Images and buttons'),
+          child: DiceRoller(),
         ),
         );
   }
